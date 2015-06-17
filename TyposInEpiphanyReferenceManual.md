@@ -4,7 +4,7 @@
 * In LD/STR(INDEX)32 and RM should be RN
 * The UNIMPL instruction is marked as 16 bit but cannot fit into 16 bits
 * The BITR instruction has a 5-bit immediate integer, according to the decode table on page 155, but on page 81, the instruction only takes operands from registers.
-* 
+* FLOAT, FIX and FABS have some extra bits in the decode table for an "rm" operand
 
 ## Elsewhere
 
